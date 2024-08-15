@@ -1,2 +1,0 @@
-# Byg statics
-
