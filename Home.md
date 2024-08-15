@@ -2,6 +2,7 @@
 
 ### - Onload
 Hent data
+Byg statics 
 
 ### - hentData
 Hent data fra local storage  
@@ -11,7 +12,6 @@ Error besked hvis dataen ikke kan hentes
 ### - dataReceived
 Sorter data til liste section  
 Sorter data til liste items  
-Byg statics  
 Byg liste sections med data
    
 
