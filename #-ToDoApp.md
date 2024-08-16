@@ -1,33 +1,33 @@
 # Onload
 
 ### - Onload
-Hent data
-Byg statics 
+    Hent data
+    Byg statics 
 
 ### - hentData
-Hent data fra local storage  
-Send data til dataReceived  
-Error besked hvis dataen ikke kan hentes
+    Hent data fra local storage  
+    Send data til dataReceived  
+    Error besked hvis dataen ikke kan hentes
  
 ### - dataReceived
-Sorter data til liste section  
-Sorter data til liste items  
-Byg liste sections med data
+    Sorter data til liste section  
+    Sorter data til liste items  
+    Byg liste sections med data
 
 
 # Byg Statics
 
 ## - Byg title
-Find element og byg titlen
+    Find element og byg titlen
 
 ## - Byg footer
-Find element og byg footer med nyListeKnap og settingsKnap  
+    Find element og byg footer med nyListeKnap og settingsKnap  
 
 ### - nyListeKnap 
-Skal åbne en ny liste
+    Skal åbne en ny liste
 
 ### - settingsKnap
-Skal åbne settings menuen
+    Skal åbne settings menuen
 
 
 
