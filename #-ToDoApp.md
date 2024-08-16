@@ -5,7 +5,7 @@
     Byg statics 
 
 ### - hentData
-    Hent data fra local storage  
+    Hent data fra local storage  og convert det fra tekst til JS data
     Send data til dataReceived  
     Error besked hvis dataen ikke kan hentes
  
